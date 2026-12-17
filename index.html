@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сторона А — каталог винила</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header><strong>Сторона А</strong><span>Магазин винила</span></header>
+  <main>
+    <h1>Каталог пластинок</h1>
+    <form id="filters" role="search">
+      <label>Поиск<input id="search" type="search" placeholder="Альбом или исполнитель"></label>
+      <label>Категория<select id="category"><option value="">Все</option></select></label>
+      <label>Сортировка<select id="sort">
+        <option value="">По умолчанию</option>
+        <option value="asc">Сначала дешевле</option>
+        <option value="desc">Сначала дороже</option>
+      </select></label>
+      <button type="reset">Сбросить</button>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="catalog" aria-label="Пластинки"></section>
+  </main>
+</body>
+</html>
